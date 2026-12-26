@@ -8,6 +8,8 @@ let queue=items,cur=0,shown='';
 // الشريط العلوي والقائمة
 const bar=()=>$('#bar').classList.toggle('on',scrollY>innerHeight-90);
 addEventListener('scroll',bar,{passive:true});bar();
+$$('.gd').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();$('#guide').showModal();$('#guide').scrollTop=0}));
+$('#guide').onclick=e=>{if(e.target.id==='guide'||e.target.id==='gx')$('#guide').close()};
 $('#mb').onclick=()=>$('#menu').showModal();
 $('#menu').onclick=e=>{if(e.target.id!=='menu'&&!e.target.closest('a,button'))return;$('#menu').close()};
 
