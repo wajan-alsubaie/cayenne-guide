@@ -1,6 +1,6 @@
 // رسوم توضيحية: كل دالة ترجع SVG يشرح وش داخل القطعة
 const DRAW=(()=>{
-const A='#d8394a',L='#d8d1d2',D='#3a3536',M='#8b8284';
+const A='#c9505b',L='#d8d1d2',D='#3a3536',M='#8b8284';
 const t=(x,y,s,c=L,z=17)=>`<text x="${x}" y="${y}" fill="${c}" font-size="${z}" text-anchor="middle">${s}</text>`;
 const ln=(a,b,c,d,k=L,w=2,e='')=>`<path d="M${a} ${b}L${c} ${d}" stroke="${k}" stroke-width="${w}" fill="none" ${e}/>`;
 const p=(d,f='none',s=L,w=2,e='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" ${e}/>`;
