@@ -2,91 +2,97 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>كايين كوبيه 2022</title>
 <meta name="description" content="دليل عربي تفاعلي لبورشه كايين كوبيه 2022. تضغطين على أي قطعة في صور السيارة فتقرّب الصورة ويظهر رسم لما بداخلها، مع معناها وخطوات استخدامها. فيه بحث في كل المميزات وجدول مواصفات وكل التجهيزات القياسية وقائمة خيارات ونصايح عناية ومعلومات عن الكايين، بتصميم أبيض وأسود ورمادي. Interactive car guide, digital owner's handbook, spec page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e12);--ink:light-dark(#010205,#fbfcff);--soft:light-dark(#535457,#afb0b3);--line:light-dark(#d8d8db,#3a3b40);--hov:light-dark(#eeeff2,#212225);--hot:light-dark(#8a1322,#e39aa0);--red:#8a1322;--blk:#0e0e12}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e12);--ink:light-dark(#010205,#fbfcff);--soft:light-dark(#535457,#afb0b3);--line:light-dark(#d8d8db,#3a3b40);--hov:light-dark(#eeeff2,#212225);--blk:#0e0e12;--r:16px;--ease:cubic-bezier(.25,.1,.25,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:56px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3,caption,.num b{font-family:Alexandria,Tahoma,sans-serif;font-weight:500;margin:0}
-h1{font-size:clamp(38px,5.2vw,52px);line-height:1.25}h2{font-size:clamp(28px,3.4vw,40px);line-height:1.35}h3{font-size:18px;line-height:1.5}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:88px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,caption,.num b,.perf b,.facts dt{font-family:Alexandria,Tahoma,sans-serif;font-weight:400;margin:0}
+h1{font-size:clamp(46px,7.4vw,92px);line-height:1.2}h2{font-size:clamp(30px,4.2vw,54px);line-height:1.3;text-wrap:balance}h3{font-size:18px;font-weight:500;line-height:1.5}
 p{margin:0;max-width:64ch}ul,ol{list-style:none;margin:0;padding:0}img,svg{display:block;max-width:100%}img{height:auto}a{color:inherit}
 button,input{font:inherit;color:inherit}button{cursor:pointer}
-:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .w{padding-inline:max(16px,calc((100vw - 1240px)/2),4vw)}
-.brand{background:#fff;color:#010205;text-align:center;padding-block:18px 12px}.brand img{width:132px;margin:auto}.brand p{font-size:17px;font-weight:500;color:#535457;margin:8px auto 0}
-.hero{background:linear-gradient(#fff,#eceaeb 52%,#dedbdc 53%,#f3f2f2);color:#010205;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center;gap:24px}
-.hero p{margin:14px 0 24px;font-size:17px}.hero img{width:100%;mix-blend-mode:multiply;-webkit-mask:linear-gradient(90deg,#0000,#000 12% 88%,#0000);mask:linear-gradient(90deg,#0000,#000 12% 88%,#0000)}
-.cta{display:inline-block;background:var(--blk);color:#fff;text-decoration:none;padding:12px 26px;border-radius:4px;font-weight:500}.cta:hover{background:#535457}
-.num{background:var(--blk);color:#fff;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:28px}.num b{display:block;font-size:clamp(30px,4vw,46px);line-height:1.2}.num span{color:#cfc7c9}.top span{color:#fff;font-weight:500}.top p{color:#cfc7c9;font-size:15px;line-height:1.7;margin-top:8px}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;padding:12px 0;margin-inline-end:28px;text-decoration:none;font-weight:500}nav a:hover{color:var(--soft)}
-section{padding-block:clamp(44px,6vw,84px)}
-.sub{color:var(--soft);margin-top:8px}
-.tabs{display:flex;gap:8px;overflow-x:auto;margin:28px 0 20px;scrollbar-width:none}
-.tabs button{flex:none;min-height:44px;padding:6px 20px;border:1px solid var(--line);border-radius:4px;background:none}
-.tabs [aria-pressed=true]{background:var(--blk);color:#fff;border-color:light-dark(#010205,#8b8284)}
+.bar{position:fixed;inset:0 0 auto;z-index:5;height:72px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;color:#fff;transition:background .3s var(--ease)}.bar.on{background:var(--blk)}
+.bar button,.bar .go{justify-self:start;display:flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:none;font-weight:500;text-decoration:none}.bar .go{justify-self:end}
+.bar i{width:20px;height:12px;border-block:1.5px solid;display:grid;align-items:center}.bar i::after{content:"";border-top:1.5px solid}.bar img{width:clamp(130px,15vw,194px)}
+.hero{position:relative;min-height:100svh;background:#0e0e12;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding-block:110px 104px;overflow:hidden;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:brightness(.8) contrast(1.06)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0e0e12e6,#0e0e1200 24%),linear-gradient(#0e0e1200 42%,#0e0e12d9 78%,#0e0e12),radial-gradient(75% 75% at 50% 48%,#0e0e1200 45%,#0e0e12b3)}
+.hero p{font-size:clamp(17px,1.6vw,21px)}.hero .cta{margin-top:26px}
+.cta{display:inline-block;background:#ffffff2e;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);color:#fff;text-decoration:none;padding:13px 28px;border-radius:8px;font-weight:500;transition:background .25s var(--ease)}.cta:hover{background:#ffffff52}
+.down{position:absolute;bottom:26px;left:50%;margin-left:-22px;width:44px;height:44px;display:grid;place-items:center;text-decoration:none;font-size:24px;line-height:1}
+section{padding-block:clamp(56px,7.5vw,108px)}
+.hi{text-align:center}.hi>img{width:62px;margin:0 auto 22px;mix-blend-mode:multiply}.hi p{margin-inline:auto;font-size:clamp(20px,2.4vw,30px);line-height:1.65;max-width:34ch}.hi .bye{color:var(--soft);font-size:18px;margin-top:14px}
+@media(prefers-color-scheme:dark){.hi>img{display:none}}
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:clamp(36px,5vw,64px);text-align:start}
+.card{position:relative;grid-column:span 2;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;padding-inline-end:76px;isolation:isolate;background:#0e0e12}.card:nth-child(-n+2){grid-column:span 3;aspect-ratio:16/10}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:brightness(.82);transition:transform .6s var(--ease)}.card:hover img{transform:scale(1.04)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0e0e1200 35%,#0e0e12e0 82%)}
+.card b{font:500 20px/1.5 Alexandria,Tahoma,sans-serif}.card span{font-size:15px;line-height:1.6}
+.card::after{content:"←";position:absolute;bottom:22px;inset-inline-end:22px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#ffffff33;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.num{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.num b{display:block;font-size:clamp(40px,5.4vw,68px);line-height:1.2}.num span{font-weight:500}.num p{color:var(--soft);font-size:15px;margin-top:8px}
+.top{border-top:1px solid var(--line);padding-block:clamp(40px,5vw,72px)}
+.sub{color:var(--soft);margin-top:10px}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:32px 0 20px;scrollbar-width:none}
+.tabs button{flex:none;min-height:46px;padding:6px 22px;border:0;border-radius:8px;background:var(--hov);font-weight:500;transition:background .25s var(--ease)}.tabs button:hover{background:var(--line)}
+.tabs [aria-pressed=true],.tabs [aria-pressed=true]:hover{background:var(--ink);color:var(--bg)}
 .scene{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:32px;align-items:start}
-.pic{position:relative;direction:ltr;overflow:hidden}.pic img{width:100%}
-.dot{position:absolute;width:44px;height:44px;margin:-22px;border:0;background:none;padding:8px}
-.dot i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fff;color:#010205;font:600 14px/1 Alexandria,sans-serif;box-shadow:0 0 0 1.5px #010205,0 0 0 6px #fff6}
-.dot:hover i,.dot:focus-visible i{background:var(--red);color:#fff}
-.row{width:100%;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;text-align:start;min-height:50px;padding:6px 8px;border:0;border-bottom:1px solid var(--line);background:none}
-.row:hover{background:var(--hov)}.row b{color:var(--ink);font-weight:600}.row span{font-weight:500}
-small{font-size:13px;color:var(--soft);white-space:nowrap}small.o{color:var(--ink);font-weight:500}
-.find{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 12px}.find input{flex:1 1 280px;min-height:50px;font-size:16px;padding:8px 16px;border:1px solid var(--soft);border-radius:4px;background:var(--bg)}
+.pic{position:relative;direction:ltr;overflow:hidden;border-radius:var(--r)}.pic img{width:100%}
+.dot{position:absolute;width:44px;height:44px;margin:-22px;border:0;background:none;padding:7px}
+.dot i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0e0e12b8;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:500 14px/1 Alexandria,sans-serif;box-shadow:0 0 0 1.5px #ffffffd9;transition:background .2s,color .2s}
+.dot:hover i,.dot:focus-visible i{background:#fff;color:#010205}
+.row{width:100%;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;text-align:start;min-height:54px;padding:8px;border:0;border-bottom:1px solid var(--line);background:none}
+.row:hover{background:var(--hov)}.row b{color:var(--soft);font-weight:500}.row span{font-weight:500}
+small{font-size:13px;color:var(--soft);white-space:nowrap}small.o{background:var(--hov);color:var(--ink);font-weight:500;padding:3px 10px;border-radius:4px;justify-self:end}.row:hover small.o{background:var(--bg)}
+.find{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 16px}.find input{flex:1 1 280px;min-height:54px;font-size:16px;padding:8px 18px;border:1px solid var(--soft);border-radius:8px;background:var(--bg)}
 .find .tabs{margin:0;align-items:center}
-.all{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:36px}.all .row{grid-template-columns:minmax(0,1fr) auto;min-height:56px}
-.dark{background:var(--blk);color:#fff}.dark .sub{color:#cfc7c9}
-.dim{direction:ltr;background:#fff;color:#010205;padding-bottom:16px;margin-top:28px}.dim img{width:100%;max-width:860px;margin:auto}
-.rule{max-width:860px;margin:auto;position:relative;height:42px}.rule i{position:absolute;border:2px solid #afb0b3;border-top:0;height:12px}
-.rule em{position:absolute;top:11px;left:50%;transform:translateX(-50%);font-style:normal;font-weight:600;white-space:nowrap;direction:rtl;font-size:15px}
-.dark .num{padding-block:28px 0}
-table{border-collapse:collapse;width:100%;break-inside:avoid;margin-bottom:36px}caption{text-align:start;font-size:19px;padding-bottom:8px}
-td,th{padding:9px 0;border-top:1px solid var(--line);text-align:start;vertical-align:top;font-weight:400}th{color:var(--soft);width:44%;padding-inline-end:12px}td{font-weight:500}
-.col{columns:2;column-gap:56px;margin-top:32px}.col li{break-inside:avoid;display:grid;grid-template-columns:56px minmax(0,1fr);padding:9px 0;border-top:1px solid var(--line)}.col li b{color:var(--ink);direction:ltr;text-align:right;font-weight:600}
-.note li{padding:8px 0;max-width:84ch}
+.all{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:36px}.all .row{grid-template-columns:minmax(0,1fr) auto;min-height:60px}
+.dark{background:var(--blk);color:#fff}.dark .sub{color:#afb0b3}
+.dim{direction:ltr;background:#fff;color:#010205;padding-bottom:20px;margin-top:36px;border-radius:var(--r);overflow:hidden}.dim img{width:100%;max-width:860px;margin:auto;-webkit-mask:linear-gradient(90deg,#0000,#000 9% 91%,#0000);mask:linear-gradient(90deg,#0000,#000 9% 91%,#0000)}
+.rule{max-width:860px;margin:auto;position:relative;height:42px}.rule i{position:absolute;border:1.5px solid #7c7f85;border-top:0;height:12px}
+.rule em{position:absolute;top:11px;left:50%;transform:translateX(-50%);font-style:normal;font-weight:500;white-space:nowrap;direction:rtl;font-size:15px}
+.dark .num{padding-top:44px}.dark .num b{font-size:clamp(32px,4vw,48px)}.dark .num span{color:#afb0b3;font-weight:400}
+table{border-collapse:collapse;width:100%;break-inside:avoid;margin-bottom:44px}caption{text-align:start;font-size:21px;padding-bottom:10px}
+td,th{padding:11px 0;border-top:1px solid var(--line);text-align:start;vertical-align:top;font-weight:400}th{color:var(--soft);width:44%;padding-inline-end:12px}td{font-weight:500}
+.col{columns:2;column-gap:56px;margin-top:36px}.col li{break-inside:avoid;display:grid;grid-template-columns:60px minmax(0,1fr);padding:11px 0;border-top:1px solid var(--line)}.col li b{color:var(--soft);direction:ltr;text-align:right;font-weight:500}
+.note h2{font-size:clamp(26px,3vw,36px)}.note li{padding:8px 0;max-width:84ch;color:#d8d8db}
 [style="padding-top:0"]{scroll-margin-top:24px}
-footer{background:#fff;color:#5c5557;text-align:center;padding-block:28px;font-size:14px;border-top:1px solid var(--line)}
-.when{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:32px;border-top:2px solid var(--ink)}
-.when>div{padding:18px 0 0;padding-inline-end:24px}.when li{padding:8px 0;border-bottom:1px solid var(--line)}
-.care{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:48px}.care p{margin-top:4px}
-.facts{background:var(--hov)}.facts dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px;margin:32px 0 0}.facts dt{font:500 clamp(28px,3.4vw,42px)/1.35 Alexandria,Tahoma,sans-serif}.facts dd{margin:6px 0 0;max-width:40ch}
-@media(max-width:820px){.when,.care,.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.when,.care,.facts dl{grid-template-columns:minmax(0,1fr);gap:24px}.when>div{padding-inline-end:0}}
-.hi{background:var(--blk);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 64px;padding-block:44px}.hi h2{margin-bottom:10px}.hi .bye{font-weight:600;margin-top:16px}.hi li{padding:9px 0;border-top:1px solid #3a3b40}.hi li:first-child{border-top:0;padding-top:0}.hi a{font-weight:600;text-underline-offset:5px}.hi :focus-visible{outline-color:#fff}
-@media(max-width:820px){.hi{grid-template-columns:minmax(0,1fr);padding-block:32px}}
-.perf{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:32px;padding-bottom:12px}.perf b{display:block;font:500 34px/1.3 Alexandria,Tahoma,sans-serif}
-.eq{columns:2;column-gap:56px;margin-top:32px}.eq>div{margin-bottom:36px}.eq h3{break-after:avoid;padding-bottom:6px}.eq li{break-inside:avoid;border-top:1px solid var(--line);padding:10px 0}.eq b,.eq span,.eq em{display:block}.eq b{font-weight:600}.eq span{color:var(--soft)}.eq em{font-style:normal;font-weight:500;color:var(--hot)}
-@media(max-width:820px){.perf{grid-template-columns:repeat(2,minmax(0,1fr))}.eq{columns:1}}@media(max-width:520px){.perf{grid-template-columns:minmax(0,1fr)}}
-dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink)}
-dialog[open]{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.info:focus{outline:none}
-.info{overflow-y:auto;padding:24px clamp(18px,3vw,44px) 90px;overscroll-behavior:contain}
-.info h2{font-size:clamp(25px,2.8vw,34px);margin:4px 0 0}.info h3{margin:22px 0 4px}
-.info ol{counter-reset:s}.info li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);padding:8px 0;border-top:1px solid var(--line)}.info li::before{content:counter(s);font:600 16px/1.75 Alexandria,sans-serif;color:var(--soft)}
-.tip{background:var(--hov);padding:12px 16px;margin-top:18px}.src{font-size:14px;color:var(--soft);margin-top:18px}
+footer{background:var(--blk);color:#afb0b3;text-align:center;padding-block:36px;font-size:14px;border-top:1px solid #3a3b40}footer img{width:170px;margin:0 auto 18px}
+.when{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}.when>div,.tiles>div{background:var(--hov);border-radius:var(--r);padding:24px}.when li{padding:9px 0;border-bottom:1px solid var(--line)}.when li:last-child{border:0}
+.care{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}.care p{margin-top:6px}
+.perf{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:40px;padding-bottom:20px}.perf b{display:block;font-size:40px;line-height:1.3}.perf p{color:var(--soft)}
+.facts dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 40px;margin:40px 0 0}.facts dt{font-size:clamp(30px,3.6vw,46px);line-height:1.35}.facts dd{margin:6px 0 0;max-width:40ch;color:var(--soft)}
+.eq{columns:2;column-gap:56px;margin-top:36px}.eq>div{margin-bottom:44px}.eq h3{font-size:21px;font-weight:400;font-family:Alexandria,Tahoma,sans-serif;break-after:avoid;padding-bottom:8px}.eq li{break-inside:avoid;border-top:1px solid var(--line);padding:12px 0}.eq b,.eq span{display:block}.eq b{font-weight:500}.eq span{color:var(--soft)}.eq em{display:inline-block;font-style:normal;font-size:14px;font-weight:500;background:var(--hov);border-radius:4px;padding:3px 10px;margin-top:6px}
+#menu{border:0;margin:0;padding:88px max(24px,4vw) 32px;width:min(100vw,440px);height:100dvh;max-width:none;max-height:none;background:var(--bg);color:var(--ink)}#menu::backdrop{background:#0e0e12a6;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#menu a{display:block;padding:11px 0;text-decoration:none;font:400 23px/1.5 Alexandria,Tahoma,sans-serif}#menu a:hover{color:var(--soft)}#menu button{position:absolute;top:20px;inset-inline-start:max(24px,4vw);min-height:44px;padding:0;border:0;background:none;font-weight:500}
+#dlg{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink)}
+#dlg[open]{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.info:focus{outline:none}
+.info{overflow-y:auto;padding:32px clamp(18px,3vw,44px) 96px;overscroll-behavior:contain}
+.info h2{font-size:clamp(26px,3vw,38px);margin:10px 0 0}.info h3{margin:24px 0 4px}
+.info ol{counter-reset:s}.info li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);padding:9px 0;border-top:1px solid var(--line)}.info li::before{content:counter(s);font:500 15px/1.8 Alexandria,sans-serif;color:var(--soft)}
+.tip{background:var(--hov);border-radius:8px;padding:14px 18px;margin-top:20px}.src{font-size:14px;color:var(--soft);margin-top:18px}
 .stage{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr);background:var(--blk);height:100dvh;direction:ltr}.stage.solo{grid-template-rows:minmax(0,1fr) 0}
 .zoom{position:relative;overflow:hidden;background:#fff}.zoom img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;transition:transform .9s cubic-bezier(.3,.1,.2,1)}
-.ring{position:absolute;width:64px;height:64px;margin:-32px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--red);pointer-events:none;transition:left .9s,top .9s}
+.ring{position:absolute;width:64px;height:64px;margin:-32px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1.5px #0e0e1299;pointer-events:none;transition:left .9s,top .9s}
 .in{color:#fff;display:grid;place-items:center;padding:10px;overflow:hidden}.in svg{width:100%;height:100%;font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;direction:rtl;animation:up .6s .5s both}
 .lift{animation:lift 3s ease-in-out infinite alternate}
 @keyframes up{from{opacity:0;transform:translateY(24px)}}@keyframes lift{0%,25%{transform:translateY(0)}75%,to{transform:translateY(-34px)}}
 .ctl{position:fixed;bottom:0;left:0;width:41.666vw;display:flex;gap:8px;padding:12px clamp(18px,3vw,44px);background:var(--bg);border-top:1px solid var(--line)}
-.ctl button{flex:1;min-height:46px;border:1px solid var(--line);background:none;border-radius:4px;font-weight:500}.ctl button:hover{background:var(--hov)}.ctl #x{background:var(--blk);color:#fff;border-color:light-dark(#010205,#8b8284)}
-@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);padding-block:8px 32px;gap:0}.hero>img{order:-1}.num{grid-template-columns:repeat(2,minmax(0,1fr))}.scene{grid-template-columns:minmax(0,1fr);gap:12px}.col{columns:1}
-dialog[open]{display:block;overflow-y:auto}.stage{height:auto;grid-template-rows:34dvh auto}.stage.solo{grid-template-rows:34dvh 0}.in{padding:8px}.in svg{height:auto}.solo .in{display:none}.info{overflow:visible;padding-top:18px}.ctl{width:100%}}
-@media(max-width:520px){.dot i{width:24px;height:24px;font-size:12px;margin:2px}.scene .pic{margin-inline:-16px}}
+.ctl button{flex:1;min-height:48px;border:0;background:var(--hov);border-radius:8px;font-weight:500}.ctl button:hover{background:var(--line)}.ctl #x{background:var(--ink);color:var(--bg)}
+@media(max-width:820px){.hero>img{inset:17svh 0 auto;height:37svh;filter:brightness(.8) contrast(1.05);-webkit-mask:linear-gradient(#0000,#000 22% 70%,#0000);mask:linear-gradient(#0000,#000 22% 70%,#0000)}.hero{padding-bottom:88px}
+.cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px;scrollbar-width:none;gap:12px}.card,.card:nth-child(-n+2){flex:0 0 82%;aspect-ratio:1;scroll-snap-align:start}
+.num,.perf,.when,.care,.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}.scene{grid-template-columns:minmax(0,1fr);gap:12px}.col,.eq{columns:1}
+#dlg[open]{display:block;overflow-y:auto}.stage{height:auto;grid-template-rows:34dvh auto}.stage.solo{grid-template-rows:34dvh 0}.in{padding:8px}.in svg{height:auto}.solo .in{display:none}.info{overflow:visible;padding-top:22px}.ctl{width:100%}}
+@media(max-width:520px){.when,.care,.facts dl{grid-template-columns:minmax(0,1fr)}.facts dl{gap:28px}.dot i{width:26px;height:26px;font-size:12px;margin:2px}.bar .go{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<header class="brand"><img src="img/logo.jpg" width="389" height="209" alt="شعار بورشه"><p>دليل شخصي لي سيارة الجميلة طيف</p></header>
-<section class="hi w" id="hi"><div><h2>أهلًا طيف</h2><p>هذا موقع خاص بسيارتك الكايين كوبيه، فيه كل اللي تحتاجين تعرفينه عنها بكلام بسيط.</p><p class="bye">تتهنين فيها يا جميلة، وسوقي بهدوء 🤍</p></div>
-<ul><li><a href="#car">ابدئي من صورة السيارة:</a> اختاري الجهة واضغطي على أي رقم، وتشوفين وش القطعة ووش تفيدك وكيف تستخدمينها.</li>
-<li><a href="#all">تدورين شي معيّن؟</a> اكتبي اللي تبغينه في البحث، مثل: شنطة، صوت، موقف.</li>
-<li><a href="#options">وش يميز سيارتك؟</a> أي شي عليه "صُمم خصيصًا لي طيف" جا في سيارتك بالطلب.</li>
-<li><a href="#specs">تحبين الأرقام؟</a> هنا القوة والسرعة ومعنى كل رقم.</li>
-<li><a href="#care">قبل ما تطلعين فيها:</a> شوفي وش تسوين كل أسبوع وكل شهر وكل سنة عشان تبقى مثل الجديدة.</li></ul></section>
-<div class="hero w"><div><h1>كايين كوبيه 2022</h1><p>اضغطي على أي قطعة في السيارة. تقرّب لك الصورة وتشوفين وش داخلها، ووش تعني، وكيف تستخدمينها خطوة خطوة.</p><a class="cta" href="#car">استكشفي السيارة</a></div><img src="img/front.jpg" alt="كايين كوبيه رمادية من الأمام بجنوط سوداء ومقاعد حمراء"></div>
+<header class="bar w" id="bar"><button id="mb" aria-haspopup="dialog"><i></i>القائمة</button><a href="#top" aria-label="PORSCHE، أول الصفحة"><img src="img/word.png" width="388" height="26" alt="PORSCHE"></a><a class="go" href="#all">البحث</a></header>
+<div class="hero w" id="top"><img src="img/hero.jpg" width="1790" height="1010" alt="كايين كوبيه رمادية من الأمام بجنوط سوداء ومقاعد حمراء"><h1>أهلًا طيف.</h1><p>دليل شخصي لي سيارة الجميلة طيف، كايين كوبيه 2022.</p><a class="cta" href="#car">استكشفي السيارة</a><a class="down" href="#hi" aria-label="انزلي تحت">↓</a></div>
+<section class="hi w" id="hi"><img src="img/crest.jpg" width="130" height="160" alt="شعار بورشه"><p>هذا موقع خاص بسيارتك الكايين كوبيه، فيه كل اللي تحتاجين تعرفينه عنها بكلام بسيط.</p><p class="bye">تتهنين فيها يا جميلة، وسوقي بهدوء 🤍</p>
+<div class="cards"><a class="card" href="#car"><img src="img/front.jpg" alt="" width="716" height="404" loading="lazy"><b>ابدئي من صورة السيارة</b><span>اضغطي على أي رقم، وتشوفين وش القطعة وكيف تستخدمينها.</span></a><a class="card" href="#all"><img src="img/dash.jpg" alt="" width="716" height="404" loading="lazy"><b>تدورين شي معيّن؟</b><span>اكتبي اللي تبغينه، مثل: شنطة، صوت، موقف.</span></a><a class="card" href="#options"><img src="img/seats.jpg" alt="" width="716" height="404" loading="lazy"><b>وش يميز سيارتك؟</b><span>كل شي صُمم خصيصًا لي طيف.</span></a><a class="card" href="#specs"><img src="img/side.jpg" alt="" width="716" height="404" loading="lazy"><b>تحبين الأرقام؟</b><span>القوة والسرعة ومعنى كل رقم.</span></a><a class="card" href="#care"><img src="img/rear.jpg" alt="" width="716" height="404" loading="lazy"><b>قبل ما تطلعين فيها</b><span>وش تسوين عشان تبقى مثل الجديدة.</span></a></div></section>
 <div class="num w top"><div><b>340</b><span>حصان</span><p>قوة المحرك. كل ما زاد الرقم صار التجاوز أسهل والسيارة أنشط في السرعات العالية.</p></div><div><b>450</b><span>نيوتن متر عزم</span><p>قوة السحب. هي الدفعة اللي تحسينها في ظهرك أول ما تدعسين، وتساعد في الطلعات ومع الحمل.</p></div><div><b>6.0</b><span>ثواني من 0 إلى 100</span><p>الوقت اللي تاخذه السيارة من الوقوف إلى سرعة 100. كل ما قل الرقم صارت أسرع.</p></div><div><b>243</b><span>كم/س سرعة قصوى</span><p>أقصى سرعة توصلها حسب المصنع. رقم للمعلومية، والتزمي دايمًا بسرعة الطريق.</p></div></div>
-<nav class="w" aria-label="أقسام الصفحة"><a href="#car">السيارة</a><a href="#all">كل المميزات</a><a href="#size">الأبعاد</a><a href="#specs">المواصفات</a><a href="#equip">التجهيزات</a><a href="#options">الخيارات</a><a href="#care">العناية</a><a href="#facts">معلومات حلوة</a><a href="#notes">المصادر</a></nav>
 <main>
 <section class="w" id="car"><h2>اختاري الجهة واضغطي على الرقم</h2><div class="tabs" id="views" role="group" aria-label="جهة السيارة"></div><div class="scene"><div class="pic" id="pic"></div><div id="list"></div></div></section>
 <section class="w" id="all" style="padding-top:0"><h2>كل المميزات وطريقة استخدامها</h2><p class="sub">ابحثي بالاسم أو بالشيء اللي تبغين تسوينه، مثل: شنطة، صوت، موقف.</p>
@@ -97,7 +103,7 @@ dialog[open]{display:block;overflow-y:auto}.stage{height:auto;grid-template-rows
 <div class="num"><div><b>1,983</b><span>ملم العرض بدون المرايا</span></div><div><b>2,194</b><span>ملم العرض مع المرايا</span></div><div><b>1,676</b><span>ملم الارتفاع</span></div><div><b>592</b><span>لتر الشنطة</span></div></div></section>
 <section class="w" id="specs"><h2>المواصفات الفنية</h2><p class="sub">أرقام النسخة الأوروبية لموديل 2022 بدون خيارات إضافية. النسخة الخليجية ممكن تختلف شوي.</p><div class="care perf"><div><b>340</b><h3>حصان</h3><p>قوة المحرك. كل ما زاد الرقم صار التجاوز أسهل والسيارة أنشط في السرعات العالية.</p></div><div><b>450</b><h3>نيوتن متر عزم</h3><p>قوة السحب. هي الدفعة اللي تحسينها في ظهرك أول ما تدعسين، وتساعد في الطلعات ومع الحمل.</p></div><div><b>6.0</b><h3>ثواني من 0 إلى 100</h3><p>الوقت اللي تاخذه السيارة من الوقوف إلى سرعة 100. كل ما قل الرقم صارت أسرع.</p></div><div><b>243</b><h3>كم/س سرعة قصوى</h3><p>أقصى سرعة توصلها حسب المصنع. رقم للمعلومية، والتزمي دايمًا بسرعة الطريق.</p></div></div>
 <div class="col" id="tabs"></div></section>
-<section class="w" id="equip" style="padding-top:0"><h2>كل تجهيزات كايين كوبيه 2022</h2><p class="sub">هذي التجهيزات القياسية من كتيبات بورشه. السطر الأحمر يوضح اللي اختلف في سيارتك حسب الطلب.</p><div class="eq" id="eq"></div>
+<section class="w" id="equip" style="padding-top:0"><h2>كل تجهيزات كايين كوبيه 2022</h2><p class="sub">هذي التجهيزات القياسية من كتيبات بورشه. السطر المظلل يوضح اللي اختلف في سيارتك حسب الطلب.</p><div class="eq" id="eq"></div>
 <h3>خيارات متوفرة للكوبيه وما ظهرت في طلب سيارتك</h3><p class="sub">موجودة هنا للمعرفة، عشان ما تدورين عليها في السيارة.</p><ul class="eq" id="no"></ul></section>
 <section class="w" id="options" style="padding-top:0"><h2>الخيارات اللي صُممت خصيصًا لي طيف</h2><p class="sub">الرمز هو كود الخيار عند المصنع.</p><ul class="col" id="opt"></ul></section>
 <section class="w" id="care" style="padding-top:0"><h2>كيف تحافظين على السيارة</h2><p class="sub">مواعيد تقريبية تناسب جو السعودية. موعد الصيانة الدقيق هو اللي يطلع لك في السيارة وفي كتيب الصيانة.</p>
@@ -105,7 +111,7 @@ dialog[open]{display:block;overflow-y:auto}.stage{height:auto;grid-template-rows
 <div><h3>كل شهر</h3><ul><li>ضغط الكفرات وهي باردة</li><li>مستوى الزيت من الشاشة</li><li>ماء المسّاحات</li></ul></div>
 <div><h3>كل سنة أو 15,000 كم</h3><ul><li>صيانة دورية وتغيير الزيت</li><li>فحص الفرامل والكفرات</li><li>فحص فلتر المكيف، خصوصًا بعد مواسم الغبار</li></ul></div>
 <div><h3>كل سنتين</h3><ul><li>زيت الفرامل</li><li>فحص البطارية قبل الصيف</li><li>وزن الأذرعة إذا أكل الكفر من جهة وحدة</li></ul></div></div>
-<div class="care"><div><h3>الشمس والحر</h3><p>وقّفي في الظل وسكّري ستارة السقف. افتحي الأبواب دقيقة قبل ما تشغّلين المكيف، عشان يطلع الهواء الحار.</p></div>
+<div class="care tiles"><div><h3>الشمس والحر</h3><p>وقّفي في الظل وسكّري ستارة السقف. افتحي الأبواب دقيقة قبل ما تشغّلين المكيف، عشان يطلع الهواء الحار.</p></div>
 <div><h3>الغبار</h3><p>لا تمسحين الغبار وهو ناشف لأنه يخدش الطلاء. رشّي السيارة بالماء أول، وبعدها اغسليها.</p></div>
 <div><h3>الطلاء الأسود اللامع</h3><p>فكّري في طبقة حماية شفافة للصدام والحواف. هذي أكثر أماكن تنخدش من الحصى.</p></div>
 <div><h3>الجنوط 22</h3><p>خففي قبل الحفر والمطبات، وابعدي عن الرصيف. لا تستخدمين منظف حمضي على الجنوط، ولا تغسلينها وهي حارة.</p></div>
@@ -130,6 +136,7 @@ dialog[open]{display:block;overflow-y:auto}.stage{height:auto;grid-template-rows
 <li>الخيارات من طلب شراء بتاريخ 20 ديسمبر 2021. تأكدي من السيارة نفسها لو تغيّر شيء قبل التسليم.</li>
 <li>مقاس كفرات 22 من نشرات بورشه لجنوط الكوبيه، فاقرئي المقاس من جدار الكفر قبل الشراء. وقوة BOSE من مواصفات كايين GTS من نفس الجيل.</li>
 <li><a href="https://contentful-assets.porsche.com/u1ih0u5p8hpf/5GSdsvjepEyTePzvU7bF4X/74129d6eea8373d5e5046b82dbb904ad/Porsche_MY22_Cayenne_QSG.pdf">الدليل السريع لكايين 2022</a>، <a href="https://pnr-prd2-pub1.newsroom.porsche.com/dam/jcr:5449974f-d962-4bd1-95a5-c99628db6c45/PAG_Cayenne_Coupe_TD_EN.pdf">البيانات الفنية</a>، <a href="https://autocatalogarchive.com/wp-content/uploads/2022/10/Porsche-Cayenne-2021-INT.pdf">الكتيب الدولي</a>، <a href="https://newsroom.porsche.com/dam/jcr:0690731d-b86f-4c74-8e51-d38e6a096f27/PCNA19_0595_us.pdf">ملف إطلاق الكوبيه</a>، <a href="https://www.manualslib.com/manual/2510686/Porsche-Cayenne-2020.html?page=235">الجناح الخلفي في دليل 2020</a>، <a href="https://static.nhtsa.gov/odi/tsbs/2022/MC-10208591-0001.pdf">الشكمان الرياضي</a>، <a href="https://newsroom.porsche.com/en/2019/products/porsche-cayenne-turbo-coupe-suv-rear-section-spoiler-roof-concepts-17277.html">إطلاق الكوبيه</a>، <a href="https://newsroom.porsche.com/en/products/porsche-cayenne-2017-interior-advanced-cockpit-pcm-connectivity-third-generation-suv-14079.html">المقصورة</a>، <a href="https://newsroom.porsche.com/en_AU/2021/products/porsche-communication-management-6-0-infotainment-25463.html">نظام PCM 6.0</a>، <a href="https://media.porsche.com/mediakit/cayenne-gts/en/the-new-cayenne-gts/design-und-ausstattung">نظام الصوت</a>، <a href="https://static.nhtsa.gov/odi/tsbs/2023/MC-10245073-0001.pdf">مقاسات الكفرات</a>، <a href="https://dealer.porsche.com/au/goldcoast/en-AU/Service/Service-Products-and-Pricing/Cayenne-Service">جدول الصيانة</a>، <a href="https://newsroom.porsche.com/en_US/2022/products/porsche-cayenne-anniversary-20-years-success-story-28517.html">تاريخ الكايين</a>، <a href="https://newsroom.porsche.com/en_US/2021/products/porsche-performance-cayenne-record-time-nürburgring-nordschleife-24823.html">رقم نوربورغرينغ</a>، <a href="https://www.elferspot.com/en/magazine/why-do-porsches-have-the-key-on-the-left/">قصة التشغيل يسار</a>.</li></ul></section>
-</main><footer class="w">صفحة شخصية غير رسمية، وليست تابعة لبورشه أو لأي وكيل. اسم بورشه وشعارها ملك لشركة بورشه.</footer>
+</main><footer class="w"><img src="img/word.png" width="388" height="26" alt="">صفحة شخصية غير رسمية، وليست تابعة لبورشه أو لأي وكيل. اسم بورشه وشعارها ملك لشركة بورشه.</footer>
+<dialog id="menu" aria-label="القائمة"><button id="mx">✕ إغلاق</button><nav aria-label="أقسام الصفحة"><a href="#car">السيارة</a><a href="#all">كل المميزات</a><a href="#size">الأبعاد</a><a href="#specs">المواصفات</a><a href="#equip">التجهيزات</a><a href="#options">الخيارات</a><a href="#care">العناية</a><a href="#facts">معلومات حلوة</a><a href="#notes">المصادر</a></nav></dialog>
 <dialog id="dlg" aria-labelledby="ttl"><div class="stage" id="stage"><div class="zoom" id="zoom"><img alt=""><div class="ring"></div></div><div class="in" id="in"></div></div><div class="info" id="info" tabindex="-1"></div><div class="ctl"><button id="prev">السابق</button><button id="next">التالي</button><button id="x">إغلاق</button></div></dialog>
 <script src="draw.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>

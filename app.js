@@ -5,6 +5,12 @@ const by=id=>items.find(i=>i.id===id);
 const tag=i=>i.order?'<small class="o">صُمم خصيصًا لي طيف</small>':'<small>قياسي</small>';
 let queue=items,cur=0,shown='';
 
+// الشريط العلوي والقائمة
+const bar=()=>$('#bar').classList.toggle('on',scrollY>innerHeight-90);
+addEventListener('scroll',bar,{passive:true});bar();
+$('#mb').onclick=()=>$('#menu').showModal();
+$('#menu').onclick=e=>{if(e.target.id!=='menu'&&!e.target.closest('a,button'))return;$('#menu').close()};
+
 // الصور والنقاط
 function view(k){
   const l=items.filter(i=>i.photo===k&&!HIDDEN.includes(i.id));
