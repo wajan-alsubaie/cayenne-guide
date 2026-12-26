@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>كايين كوبيه 2022</title>
+<meta name="description" content="دليل عربي تفاعلي لبورشه كايين كوبيه 2022. تضغطين على أي قطعة في صور السيارة فتقرّب الصورة ويظهر رسم لما بداخلها، مع معناها وخطوات استخدامها. فيه بحث في كل المميزات وجدول مواصفات وكل التجهيزات القياسية وقائمة خيارات ونصايح عناية ومعلومات عن الكايين، بتصميم أبيض وأسود مع أحمر بوردو. Interactive car guide, digital owner's handbook, spec page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e12);--ink:light-dark(#010205,#fbfcff);--soft:light-dark(#535457,#afb0b3);--line:light-dark(#d8d8db,#3a3b40);--hov:light-dark(#eeeff2,#212225);--hot:light-dark(#9e1022,#ee7f88);--red:#9e1022;--blk:#010205;--gold:#d3b574}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:56px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,caption,.num b{font-family:Alexandria,Tahoma,sans-serif;font-weight:500;margin:0}
+h1{font-size:clamp(38px,5.2vw,52px);line-height:1.25}h2{font-size:clamp(28px,3.4vw,40px);line-height:1.35}h3{font-size:18px;line-height:1.5}
+p{margin:0;max-width:64ch}ul,ol{list-style:none;margin:0;padding:0}img,svg{display:block;max-width:100%}img{height:auto}a{color:inherit}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.w{padding-inline:max(16px,calc((100vw - 1240px)/2),4vw)}
+.brand{background:#fff;color:#010205;text-align:center;padding-block:18px 12px}.brand img{width:132px;margin:auto}.brand p{font-size:17px;font-weight:500;color:#9e1022;margin:8px auto 0}
+.hero{background:linear-gradient(#fff,#eceaeb 52%,#dedbdc 53%,#f3f2f2);color:#010205;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center;gap:24px}
+.hero p{margin:14px 0 24px;font-size:17px}.hero img{width:100%;mix-blend-mode:multiply;-webkit-mask:linear-gradient(90deg,#0000,#000 12% 88%,#0000);mask:linear-gradient(90deg,#0000,#000 12% 88%,#0000)}
+.cta{display:inline-block;background:var(--blk);color:#fff;text-decoration:none;padding:12px 26px;border-radius:4px;font-weight:500}.cta:hover{background:var(--red)}
+.num{background:var(--blk);color:#fff;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:28px}.num b{display:block;font-size:clamp(30px,4vw,46px);line-height:1.2}.num span{color:#cfc7c9}.num b{color:var(--gold)}.num{border-top:4px solid var(--red)}.dark .num{border:0}.top span{color:#fff;font-weight:500}.top p{color:#cfc7c9;font-size:15px;line-height:1.7;margin-top:8px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:12px 0;margin-inline-end:28px;text-decoration:none;font-weight:500}nav a:hover{color:var(--hot)}
+section{padding-block:clamp(44px,6vw,84px)}
+.sub{color:var(--soft);margin-top:8px}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:28px 0 20px;scrollbar-width:none}
+.tabs button{flex:none;min-height:44px;padding:6px 20px;border:1px solid var(--line);border-radius:4px;background:none}
+.tabs [aria-pressed=true]{background:var(--blk);color:#fff;border-color:light-dark(#010205,#8b8284)}
+.scene{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:32px;align-items:start}
+.pic{position:relative;direction:ltr;overflow:hidden}.pic img{width:100%}
+.dot{position:absolute;width:44px;height:44px;margin:-22px;border:0;background:none;padding:8px}
+.dot i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fff;color:#010205;font:600 14px/1 Alexandria,sans-serif;box-shadow:0 0 0 1.5px #010205,0 0 0 6px #fff6}
+.dot:hover i,.dot:focus-visible i{background:var(--red);color:#fff}
+.row{width:100%;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;text-align:start;min-height:50px;padding:6px 8px;border:0;border-bottom:1px solid var(--line);background:none}
+.row:hover{background:var(--hov)}.row b{color:var(--hot);font-weight:600}.row span{font-weight:500}
+small{font-size:13px;color:var(--soft);white-space:nowrap}small.o{color:var(--hot);font-weight:500}
+.find{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 12px}.find input{flex:1 1 280px;min-height:50px;font-size:16px;padding:8px 16px;border:1px solid var(--soft);border-radius:4px;background:var(--bg)}
+.find .tabs{margin:0;align-items:center}
+.all{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:36px}.all .row{grid-template-columns:minmax(0,1fr) auto;min-height:56px}
+.dark{background:var(--blk);color:#fff}.dark .sub{color:#cfc7c9}
+.dim{direction:ltr;background:#fff;color:#010205;padding-bottom:16px;margin-top:28px}.dim img{width:100%;max-width:860px;margin:auto}
+.rule{max-width:860px;margin:auto;position:relative;height:42px}.rule i{position:absolute;border:2px solid var(--red);border-top:0;height:12px}
+.rule em{position:absolute;top:11px;left:50%;transform:translateX(-50%);font-style:normal;font-weight:600;white-space:nowrap;direction:rtl;font-size:15px}
+.dark .num{padding-block:28px 0}
+table{border-collapse:collapse;width:100%;break-inside:avoid;margin-bottom:36px}caption{text-align:start;font-size:19px;padding-bottom:8px}
+td,th{padding:9px 0;border-top:1px solid var(--line);text-align:start;vertical-align:top;font-weight:400}th{color:var(--soft);width:44%;padding-inline-end:12px}td{font-weight:500}
+.col{columns:2;column-gap:56px;margin-top:32px}.col li{break-inside:avoid;display:grid;grid-template-columns:56px minmax(0,1fr);padding:9px 0;border-top:1px solid var(--line)}.col li b{color:var(--hot);direction:ltr;text-align:right;font-weight:600}
+.note li{padding:8px 0;max-width:84ch}
+[style="padding-top:0"]{scroll-margin-top:24px}
+footer{background:#fff;color:#5c5557;text-align:center;padding-block:28px;font-size:14px;border-top:1px solid var(--line)}
+.when{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:32px;border-top:3px solid var(--red)}
+.when>div{padding:18px 0 0;padding-inline-end:24px}.when h3,.care h3{color:var(--hot)}.when li{padding:8px 0;border-bottom:1px solid var(--line)}
+.care{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:48px}.care p{margin-top:4px}
+.facts{background:var(--red);color:#fff}.facts dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px;margin:32px 0 0}.facts dt{font:500 clamp(28px,3.4vw,42px)/1.35 Alexandria,Tahoma,sans-serif}.facts dd{margin:6px 0 0;max-width:40ch}
+@media(max-width:820px){.when,.care,.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.when,.care,.facts dl{grid-template-columns:minmax(0,1fr);gap:24px}.when>div{padding-inline-end:0}}
+.perf{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:32px;padding-bottom:12px}.perf b{display:block;font:500 34px/1.3 Alexandria,Tahoma,sans-serif;color:var(--hot)}
+.eq{columns:2;column-gap:56px;margin-top:32px}.eq>div{margin-bottom:36px}.eq h3{color:var(--hot);break-after:avoid;padding-bottom:6px}.eq li{break-inside:avoid;border-top:1px solid var(--line);padding:10px 0}.eq b,.eq span,.eq em{display:block}.eq b{font-weight:600}.eq span{color:var(--soft)}.eq em{font-style:normal;font-weight:500;color:var(--hot)}
+@media(max-width:820px){.perf{grid-template-columns:repeat(2,minmax(0,1fr))}.eq{columns:1}}@media(max-width:520px){.perf{grid-template-columns:minmax(0,1fr)}}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink)}
+dialog[open]{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.info:focus{outline:none}
+.info{overflow-y:auto;padding:24px clamp(18px,3vw,44px) 90px;overscroll-behavior:contain}
+.info h2{font-size:clamp(25px,2.8vw,34px);margin:4px 0 0}.info h3{margin:22px 0 4px;color:var(--hot)}
+.info ol{counter-reset:s}.info li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);padding:8px 0;border-top:1px solid var(--line)}.info li::before{content:counter(s);font:600 16px/1.75 Alexandria,sans-serif;color:var(--hot)}
+.tip{background:var(--hov);padding:12px 16px;margin-top:18px}.src{font-size:14px;color:var(--soft);margin-top:18px}
+.stage{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr);background:var(--blk);height:100dvh;direction:ltr}.stage.solo{grid-template-rows:minmax(0,1fr) 0}
+.zoom{position:relative;overflow:hidden;background:#fff}.zoom img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;transition:transform .9s cubic-bezier(.3,.1,.2,1)}
+.ring{position:absolute;width:64px;height:64px;margin:-32px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--red);pointer-events:none;transition:left .9s,top .9s}
+.in{color:#fff;display:grid;place-items:center;padding:10px;overflow:hidden}.in svg{width:100%;height:100%;font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;direction:rtl;animation:up .6s .5s both}
+.lift{animation:lift 3s ease-in-out infinite alternate}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}@keyframes lift{0%,25%{transform:translateY(0)}75%,to{transform:translateY(-34px)}}
+.ctl{position:fixed;bottom:0;left:0;width:41.666vw;display:flex;gap:8px;padding:12px clamp(18px,3vw,44px);background:var(--bg);border-top:1px solid var(--line)}
+.ctl button{flex:1;min-height:46px;border:1px solid var(--line);background:none;border-radius:4px;font-weight:500}.ctl button:hover{background:var(--hov)}.ctl #x{background:var(--blk);color:#fff;border-color:light-dark(#010205,#8b8284)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);padding-block:8px 32px;gap:0}.hero>img{order:-1}.num{grid-template-columns:repeat(2,minmax(0,1fr))}.scene{grid-template-columns:minmax(0,1fr);gap:12px}.col{columns:1}
+dialog[open]{display:block;overflow-y:auto}.stage{height:auto;grid-template-rows:34dvh auto}.stage.solo{grid-template-rows:34dvh 0}.in{padding:8px}.in svg{height:auto}.solo .in{display:none}.info{overflow:visible;padding-top:18px}.ctl{width:100%}}
+@media(max-width:520px){.dot i{width:24px;height:24px;font-size:12px;margin:2px}.scene .pic{margin-inline:-16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header class="brand"><img src="img/logo.jpg" width="389" height="209" alt="شعار بورشه"><p>دليل شخصي لي سيارة الجميلة طيف</p></header>
+<div class="hero w"><div><h1>كايين كوبيه 2022</h1><p>اضغطي على أي قطعة في السيارة. تقرّب لك الصورة وتشوفين وش داخلها، ووش تعني، وكيف تستخدمينها خطوة خطوة.</p><a class="cta" href="#car">استكشفي السيارة</a></div><img src="img/front.jpg" alt="كايين كوبيه رمادية من الأمام بجنوط سوداء ومقاعد حمراء"></div>
+<div class="num w top"><div><b>340</b><span>حصان</span><p>قوة المحرك. كل ما زاد الرقم صار التجاوز أسهل والسيارة أنشط في السرعات العالية.</p></div><div><b>450</b><span>نيوتن متر عزم</span><p>قوة السحب. هي الدفعة اللي تحسينها في ظهرك أول ما تدعسين، وتساعد في الطلعات ومع الحمل.</p></div><div><b>6.0</b><span>ثواني من 0 إلى 100</span><p>الوقت اللي تاخذه السيارة من الوقوف إلى سرعة 100. كل ما قل الرقم صارت أسرع.</p></div><div><b>243</b><span>كم/س سرعة قصوى</span><p>أقصى سرعة توصلها حسب المصنع. رقم للمعلومية، والتزمي دايمًا بسرعة الطريق.</p></div></div>
+<nav class="w" aria-label="أقسام الصفحة"><a href="#car">السيارة</a><a href="#all">كل المميزات</a><a href="#size">الأبعاد</a><a href="#specs">المواصفات</a><a href="#equip">التجهيزات</a><a href="#options">الخيارات</a><a href="#care">العناية</a><a href="#facts">معلومات حلوة</a><a href="#notes">المصادر</a></nav>
+<main>
+<section class="w" id="car"><h2>اختاري الجهة واضغطي على الرقم</h2><div class="tabs" id="views" role="group" aria-label="جهة السيارة"></div><div class="scene"><div class="pic" id="pic"></div><div id="list"></div></div></section>
+<section class="w" id="all" style="padding-top:0"><h2>كل المميزات وطريقة استخدامها</h2><p class="sub">ابحثي بالاسم أو بالشيء اللي تبغين تسوينه، مثل: شنطة، صوت، موقف.</p>
+<div class="find"><input id="q" type="search" placeholder="ابحثي عن ميزة" aria-label="ابحثي عن ميزة"><div class="tabs" id="filt" role="group" aria-label="تصفية"><button data-f="" aria-pressed="true">الكل</button><button data-f="1" aria-pressed="false">صُمم خصيصًا لي طيف</button><button data-f="0" aria-pressed="false">قياسي</button></div></div>
+<div class="all" id="grid"></div><p id="none" class="sub" hidden>ما لقيت ميزة بهذا الاسم. جرّبي كلمة أقصر.</p></section>
+<section class="w dark" id="size"><h2>الأبعاد</h2><p class="sub">أوطى من الكايين العادية بحوالي 20 ملم عند حافة السقف.</p>
+<div class="dim"><img src="img/side.jpg" alt="السيارة من الجانب"><div class="rule"><i style="left:25%;width:50%"></i><em>بين المحورين 2,895 ملم</em></div><div class="rule"><i style="left:8.6%;width:81.4%"></i><em>الطول 4,931 ملم</em></div></div>
+<div class="num"><div><b>1,983</b><span>ملم العرض بدون المرايا</span></div><div><b>2,194</b><span>ملم العرض مع المرايا</span></div><div><b>1,676</b><span>ملم الارتفاع</span></div><div><b>592</b><span>لتر الشنطة</span></div></div></section>
+<section class="w" id="specs"><h2>المواصفات الفنية</h2><p class="sub">أرقام النسخة الأوروبية لموديل 2022 بدون خيارات إضافية. النسخة الخليجية ممكن تختلف شوي.</p><div class="care perf"><div><b>340</b><h3>حصان</h3><p>قوة المحرك. كل ما زاد الرقم صار التجاوز أسهل والسيارة أنشط في السرعات العالية.</p></div><div><b>450</b><h3>نيوتن متر عزم</h3><p>قوة السحب. هي الدفعة اللي تحسينها في ظهرك أول ما تدعسين، وتساعد في الطلعات ومع الحمل.</p></div><div><b>6.0</b><h3>ثواني من 0 إلى 100</h3><p>الوقت اللي تاخذه السيارة من الوقوف إلى سرعة 100. كل ما قل الرقم صارت أسرع.</p></div><div><b>243</b><h3>كم/س سرعة قصوى</h3><p>أقصى سرعة توصلها حسب المصنع. رقم للمعلومية، والتزمي دايمًا بسرعة الطريق.</p></div></div>
+<div class="col" id="tabs"></div></section>
+<section class="w" id="equip" style="padding-top:0"><h2>كل تجهيزات كايين كوبيه 2022</h2><p class="sub">هذي التجهيزات القياسية من كتيبات بورشه. السطر الأحمر يوضح اللي اختلف في سيارتك حسب الطلب.</p><div class="eq" id="eq"></div>
+<h3>خيارات متوفرة للكوبيه وما ظهرت في طلب سيارتك</h3><p class="sub">موجودة هنا للمعرفة، عشان ما تدورين عليها في السيارة.</p><ul class="eq" id="no"></ul></section>
+<section class="w" id="options" style="padding-top:0"><h2>الخيارات اللي صُممت خصيصًا لي طيف</h2><p class="sub">الرمز هو كود الخيار عند المصنع.</p><ul class="col" id="opt"></ul></section>
+<section class="w" id="care" style="padding-top:0"><h2>كيف تحافظين على السيارة</h2><p class="sub">مواعيد تقريبية تناسب جو السعودية. موعد الصيانة الدقيق هو اللي يطلع لك في السيارة وفي كتيب الصيانة.</p>
+<div class="when"><div><h3>كل أسبوع</h3><ul><li>غسيل يدوي بشامبو سيارات وليفة ناعمة</li><li>مسح الكاميرات والحساسات</li><li>نظرة سريعة على الكفرات والجنوط</li></ul></div>
+<div><h3>كل شهر</h3><ul><li>ضغط الكفرات وهي باردة</li><li>مستوى الزيت من الشاشة</li><li>ماء المسّاحات</li></ul></div>
+<div><h3>كل سنة أو 15,000 كم</h3><ul><li>صيانة دورية وتغيير الزيت</li><li>فحص الفرامل والكفرات</li><li>فحص فلتر المكيف، خصوصًا بعد مواسم الغبار</li></ul></div>
+<div><h3>كل سنتين</h3><ul><li>زيت الفرامل</li><li>فحص البطارية قبل الصيف</li><li>وزن الأذرعة إذا أكل الكفر من جهة وحدة</li></ul></div></div>
+<div class="care"><div><h3>الشمس والحر</h3><p>وقّفي في الظل وسكّري ستارة السقف. افتحي الأبواب دقيقة قبل ما تشغّلين المكيف، عشان يطلع الهواء الحار.</p></div>
+<div><h3>الغبار</h3><p>لا تمسحين الغبار وهو ناشف لأنه يخدش الطلاء. رشّي السيارة بالماء أول، وبعدها اغسليها.</p></div>
+<div><h3>الطلاء الأسود اللامع</h3><p>فكّري في طبقة حماية شفافة للصدام والحواف. هذي أكثر أماكن تنخدش من الحصى.</p></div>
+<div><h3>الجنوط 22</h3><p>خففي قبل الحفر والمطبات، وابعدي عن الرصيف. لا تستخدمين منظف حمضي على الجنوط، ولا تغسلينها وهي حارة.</p></div>
+<div><h3>المحرك والتيربو</h3><p>سواقة هادية أول عشر دقايق وآخر دقيقتين. استخدمي الزيت المعتمد من بورشه وبنزين 95.</p></div>
+<div><h3>الجلد الأحمر</h3><p>امسحي الانسكاب على طول بدون فرك. نظّفي الجلد ورطّبيه كل ثلاث أشهر تقريبًا.</p></div>
+<div><h3>إذا بتوقفينها فترة طويلة</h3><p>زيدي ضغط الكفرات للحد المسموح في الملصق، ووصّلي شاحن بطارية مناسب. شغّليها وتمشّي فيها كل أسبوعين إذا ما عندك شاحن.</p></div>
+<div><h3>قبل السفر</h3><p>افحصي الكفرات والزيت وماء المسّاحات. تأكدي من عدة إصلاح الكفر، لأن سيارات كثير ما فيها كفر احتياطي.</p></div>
+<div><h3>السجل والباقة</h3><p>احتفظي بكل فاتورة صيانة، فهي ترفع قيمة السيارة وقت البيع. باقة الصيانة في الطلب مدتها 4 سنوات أو 60,000 كم، فاسألي الوكيل متى تنتهي.</p></div></div></section>
+<section class="w facts" id="facts"><h2>معلومات حلوة عن الكايين</h2><dl>
+<div><dt>2002</dt><dd>أول كايين انعرضت في معرض باريس، وكانت ثالث خط موديلات عند بورشه بعد 911 وبوكستر.</dd></div>
+<div><dt>2019</dt><dd>السنة اللي طلعت فيها الكوبيه لأول مرة، وهي من الجيل الثالث.</dd></div>
+<div><dt><bdi dir="ltr">7:38.925</bdi></dt><dd>زمن كايين Turbo GT في حلبة نوربورغرينغ سنة 2021، وكان رقم قياسي لسيارات SUV. وهي مبنية على شكل الكوبيه نفسه.</dd></div>
+<div><dt>براتيسلافا</dt><dd>المدينة اللي ينصنع فيها الجيل الثالث من الكايين، وهي عاصمة سلوفاكيا.</dd></div>
+<div><dt>PASM</dt><dd>المساعدات المتغيرة في سيارتك ظهرت أول مرة عند بورشه في الكايين الأولى.</dd></div>
+<div><dt>التشغيل يسار</dt><dd>مفتاح التشغيل على يسار الدركسون عادة قديمة عند بورشه. القصة المشهورة إنه يوفر ثواني في سباق لومان، وبعض المهتمين بالتاريخ يشككون فيها.</dd></div></dl></section>
+<section class="w dark note" id="notes"><h2>المصادر وحدودها</h2><ul style="margin-top:16px">
+<li>كل ميزة مكتوب تحتها مصدر خطواتها: دليل بورشه، أو شرح عام ممكن تختلف فيه أسماء القوائم.</li>
+<li>الدليل السريع لنسخة أمريكا، وبعض المميزات القياسية فيه ممكن تختلف في النسخة الخليجية. المرجع النهائي هو دليل المالك داخل شاشة سيارتك.</li>
+<li>نصايح العناية عامة. مواعيد 15,000 كم وزيت الفرامل من جداول وكلاء بورشه في أستراليا وأمريكا، فاسألي وكيلك عن جدول السعودية.</li>
+<li>التجهيزات القياسية من الكتيب الدولي طبعة أبريل 2021 وملف إطلاق الكوبيه في أمريكا 2019. ما لقيت قائمة منشورة للسعودية، فممكن يختلف بعضها.</li>
+<li>الرسوم الداخلية توضيحية وليست رسومات هندسية من المصنع.</li>
+<li>الخيارات من طلب شراء بتاريخ 20 ديسمبر 2021. تأكدي من السيارة نفسها لو تغيّر شيء قبل التسليم.</li>
+<li>مقاس كفرات 22 من نشرات بورشه لجنوط الكوبيه، فاقرئي المقاس من جدار الكفر قبل الشراء. وقوة BOSE من مواصفات كايين GTS من نفس الجيل.</li>
+<li><a href="https://contentful-assets.porsche.com/u1ih0u5p8hpf/5GSdsvjepEyTePzvU7bF4X/74129d6eea8373d5e5046b82dbb904ad/Porsche_MY22_Cayenne_QSG.pdf">الدليل السريع لكايين 2022</a>، <a href="https://pnr-prd2-pub1.newsroom.porsche.com/dam/jcr:5449974f-d962-4bd1-95a5-c99628db6c45/PAG_Cayenne_Coupe_TD_EN.pdf">البيانات الفنية</a>، <a href="https://autocatalogarchive.com/wp-content/uploads/2022/10/Porsche-Cayenne-2021-INT.pdf">الكتيب الدولي</a>، <a href="https://newsroom.porsche.com/dam/jcr:0690731d-b86f-4c74-8e51-d38e6a096f27/PCNA19_0595_us.pdf">ملف إطلاق الكوبيه</a>، <a href="https://www.manualslib.com/manual/2510686/Porsche-Cayenne-2020.html?page=235">الجناح الخلفي في دليل 2020</a>، <a href="https://static.nhtsa.gov/odi/tsbs/2022/MC-10208591-0001.pdf">الشكمان الرياضي</a>، <a href="https://newsroom.porsche.com/en/2019/products/porsche-cayenne-turbo-coupe-suv-rear-section-spoiler-roof-concepts-17277.html">إطلاق الكوبيه</a>، <a href="https://newsroom.porsche.com/en/products/porsche-cayenne-2017-interior-advanced-cockpit-pcm-connectivity-third-generation-suv-14079.html">المقصورة</a>، <a href="https://newsroom.porsche.com/en_AU/2021/products/porsche-communication-management-6-0-infotainment-25463.html">نظام PCM 6.0</a>، <a href="https://media.porsche.com/mediakit/cayenne-gts/en/the-new-cayenne-gts/design-und-ausstattung">نظام الصوت</a>، <a href="https://static.nhtsa.gov/odi/tsbs/2023/MC-10245073-0001.pdf">مقاسات الكفرات</a>، <a href="https://dealer.porsche.com/au/goldcoast/en-AU/Service/Service-Products-and-Pricing/Cayenne-Service">جدول الصيانة</a>، <a href="https://newsroom.porsche.com/en_US/2022/products/porsche-cayenne-anniversary-20-years-success-story-28517.html">تاريخ الكايين</a>، <a href="https://newsroom.porsche.com/en_US/2021/products/porsche-performance-cayenne-record-time-nürburgring-nordschleife-24823.html">رقم نوربورغرينغ</a>، <a href="https://www.elferspot.com/en/magazine/why-do-porsches-have-the-key-on-the-left/">قصة التشغيل يسار</a>.</li></ul></section>
+</main><footer class="w">صفحة شخصية غير رسمية، وليست تابعة لبورشه أو لأي وكيل. اسم بورشه وشعارها ملك لشركة بورشه.</footer>
+<dialog id="dlg" aria-labelledby="ttl"><div class="stage" id="stage"><div class="zoom" id="zoom"><img alt=""><div class="ring"></div></div><div class="in" id="in"></div></div><div class="info" id="info" tabindex="-1"></div><div class="ctl"><button id="prev">السابق</button><button id="next">التالي</button><button id="x">إغلاق</button></div></dialog>
+<script src="draw.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>
